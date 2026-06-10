@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", sans-serif;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(79, 1, 79);
+}
+
+h1{
+    font-size: 35px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.clock{
+    background-color: goldenrod;
+    padding: 20px 35px;
+    display: flex;
+    gap: 10px;
+    border: 10px solid gold;
+    border-radius: 15px;
+}
+
+.clock h2{
+    color: white;
+    font-size: 3rem;
+}
